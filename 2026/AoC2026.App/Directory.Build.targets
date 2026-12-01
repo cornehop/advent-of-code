@@ -1,0 +1,5 @@
+<Project>
+  <ItemGroup>
+    <None Update="**/*.txt" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
