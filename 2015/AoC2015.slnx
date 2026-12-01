@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AoC2015.App/AoC2015.App.csproj" />
+  <Project Path="AoC2015.Test/AoC2015.Test.csproj" />
+</Solution>
